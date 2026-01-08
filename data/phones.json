@@ -1,0 +1,162 @@
+[
+    {
+        "id": "1",
+        "model": "iPhone 17 Pro Max",
+        "storage": "256GB",
+        "color": "Blue",
+        "batteryHealth": 100,
+        "condition": "New",
+        "price": 140000,
+        "images": [
+            "/iphone-17-pro-max-blue.jpg"
+        ],
+        "status": "available",
+        "description": "Brand new sealed device with 1 year Apple warranty",
+        "warranty": "1 YEAR APPLE",
+        "accessoryKit": "SEALED"
+    },
+    {
+        "id": "2",
+        "model": "iPhone 17 Pro Max",
+        "storage": "256GB",
+        "color": "Cosmic Orange",
+        "batteryHealth": 100,
+        "condition": "New",
+        "price": 134500,
+        "images": [
+            "/iphone-17-pro-max-blue.jpg"
+        ],
+        "status": "available",
+        "description": "Brand new sealed device with 1 year Apple warranty",
+        "warranty": "1 YEAR APPLE",
+        "accessoryKit": "SEALED"
+    },
+    {
+        "id": "3",
+        "model": "iPhone 17 Pro Max",
+        "storage": "256GB",
+        "color": "Silver",
+        "batteryHealth": 100,
+        "condition": "New",
+        "price": 134000,
+        "images": [
+            "/iphone-17-pro-max-blue.jpg"
+        ],
+        "status": "available",
+        "description": "Brand new sealed device with 1 year Apple warranty",
+        "warranty": "1 YEAR APPLE",
+        "accessoryKit": "SEALED"
+    },
+    {
+        "id": "4",
+        "model": "iPhone 12",
+        "storage": "128GB",
+        "color": "Red",
+        "batteryHealth": 100,
+        "condition": "Pre-owned",
+        "price": 27500,
+        "images": [
+            "/iphone-12-red.jpg"
+        ],
+        "status": "available",
+        "description": "Pre-owned device with Xtreem warranty",
+        "warranty": "XTREEM WARR",
+        "accessoryKit": "UNIT"
+    },
+    {
+        "id": "5",
+        "model": "iPhone 12",
+        "storage": "128GB",
+        "color": "Blue",
+        "batteryHealth": 100,
+        "condition": "Pre-owned",
+        "price": 23000,
+        "images": [
+            "/iphone-12-blue.jpg"
+        ],
+        "status": "available",
+        "description": "Pre-owned device with Xtreem warranty",
+        "warranty": "XTREEM WARR",
+        "accessoryKit": "UNIT"
+    },
+    {
+        "id": "6",
+        "model": "iPhone 12 Mini",
+        "storage": "128GB",
+        "color": "Black",
+        "batteryHealth": 100,
+        "condition": "Pre-owned",
+        "price": 21000,
+        "images": [
+            "/iphone-12-mini-blue.jpg"
+        ],
+        "status": "available",
+        "description": "Compact design, pristine condition",
+        "warranty": "XTREEM WARR",
+        "accessoryKit": "UNIT"
+    },
+    {
+        "id": "7",
+        "model": "iPhone 12 Mini",
+        "storage": "128GB",
+        "color": "Blue",
+        "batteryHealth": 100,
+        "condition": "Pre-owned",
+        "price": 24000,
+        "images": [
+            "/iphone-12-mini-blue.jpg"
+        ],
+        "status": "available",
+        "description": "Compact design, pristine condition",
+        "warranty": "XTREEM WARR",
+        "accessoryKit": "UNIT"
+    },
+    {
+        "id": "8",
+        "model": "iPhone 12 Mini",
+        "storage": "128GB",
+        "color": "White",
+        "batteryHealth": 100,
+        "condition": "Pre-owned",
+        "price": 25000,
+        "images": [
+            "/iphone-12-mini-blue.jpg"
+        ],
+        "status": "available",
+        "description": "Compact design, pristine condition",
+        "warranty": "XTREEM WARR",
+        "accessoryKit": "UNIT"
+    },
+    {
+        "id": "9",
+        "model": "iPhone 12 Pro",
+        "storage": "256GB",
+        "color": "White",
+        "batteryHealth": 85,
+        "condition": "Pre-owned",
+        "price": 32000,
+        "images": [
+            "/iphone-12-pro-white.jpg"
+        ],
+        "status": "available",
+        "description": "Pro capabilities, great value",
+        "warranty": "XTREEM WARR",
+        "accessoryKit": "UNIT"
+    },
+    {
+        "id": "10",
+        "model": "iPhone 12 Pro",
+        "storage": "256GB",
+        "color": "Blue",
+        "batteryHealth": 100,
+        "condition": "Pre-owned",
+        "price": 34000,
+        "images": [
+            "/iphone-12-pro-white.jpg"
+        ],
+        "status": "available",
+        "description": "Pro capabilities, 100% battery",
+        "warranty": "XTREEM WARR",
+        "accessoryKit": "UNIT"
+    }
+]
